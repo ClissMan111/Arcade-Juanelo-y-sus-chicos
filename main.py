@@ -1,4 +1,5 @@
-from game import Game
+from ui.menu import ArcadeMenu
 
 if __name__ == "__main__":
-    Game().run()
+    app = ArcadeMenu()
+    app.run()
