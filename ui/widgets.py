@@ -26,3 +26,4 @@ class ArcadeButton(tk.Button):
 
     def on_leave(self, e):
         self.config(bg=BTN_COLOR)
+        //casmbio en widgets

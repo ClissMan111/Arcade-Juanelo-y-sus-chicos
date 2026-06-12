@@ -5,3 +5,4 @@ TEXT_COLOR = "#f8fafc"
 
 TITLE_FONT = ("Arial", 28, "bold")
 BTN_FONT = ("Arial", 16, "bold")
+//hola man tyenemos q cambiar el diseño 
